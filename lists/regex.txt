@@ -1,6 +1,6 @@
 
 # .NET Regex format for Technitium regexBlockListUrls
-# Generated 2026-11-28T08:35:08Z
+# Generated 2026-12-05T08:38:19Z
 # Generic ad subdomain patterns
 # Native device trackers
 # One pattern per line, NO / delimiters
